@@ -1,0 +1,326 @@
+/* Frontend Editor Styles */
+
+.editor-panel {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 400px;
+    max-width: 90vw;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    z-index: 9999;
+    overflow: hidden;
+}
+
+.editor-header {
+    background: linear-gradient(135deg, #1D355D 0%, #4A90E2 100%);
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.editor-header h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.btn-toggle {
+    background: rgba(255,255,255,0.2);
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+.btn-toggle:hover {
+    background: rgba(255,255,255,0.3);
+}
+
+.editor-content {
+    max-height: 600px;
+    overflow-y: auto;
+    padding: 20px;
+}
+
+/* Tabs */
+.editor-tabs {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 10px 15px;
+    background: transparent;
+    border: none;
+    color: #6b7280;
+    font-weight: 500;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s;
+}
+
+.tab-btn:hover {
+    color: #1D355D;
+}
+
+.tab-btn.active {
+    color: #1D355D;
+    border-bottom-color: #1D355D;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* Form Elements */
+.form-select,
+.form-input,
+.form-textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 15px;
+    transition: border-color 0.3s;
+}
+
+.form-select:focus,
+.form-input:focus,
+.form-textarea:focus {
+    outline: none;
+    border-color: #4A90E2;
+}
+
+.color-picker {
+    width: 100%;
+    height: 50px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+h4 {
+    margin: 15px 0 8px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+}
+
+/* Buttons */
+.btn-primary,
+.btn-secondary,
+.btn-upload {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+.btn-primary {
+    background: #1D355D;
+    color: white;
+    width: 100%;
+}
+
+.btn-primary:hover {
+    background: #152844;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(29, 53, 93, 0.3);
+}
+
+.btn-secondary {
+    background: #e5e7eb;
+    color: #374151;
+    width: 100%;
+    margin-top: 5px;
+}
+
+.btn-secondary:hover {
+    background: #d1d5db;
+}
+
+.btn-upload {
+    background: #4A90E2;
+    color: white;
+    width: auto;
+    margin-left: 10px;
+}
+
+.btn-upload:hover {
+    background: #357ABD;
+}
+
+/* Preview Box */
+.preview-tuerchen {
+    width: 150px;
+    height: 150px;
+    border: 2px solid #d1d5db;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    font-weight: 700;
+    margin: 15px 0;
+    transition: all 0.3s;
+}
+
+/* Sortable List */
+.sortable-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.sortable-item {
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    cursor: move;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s;
+}
+
+.sortable-item:hover {
+    background: #f3f4f6;
+    border-color: #4A90E2;
+}
+
+.sortable-item.ui-sortable-helper {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transform: scale(1.05);
+}
+
+.sortable-item .handle {
+    color: #9ca3af;
+    font-size: 18px;
+    cursor: grab;
+}
+
+.sortable-item .handle:active {
+    cursor: grabbing;
+}
+
+/* PDF Section */
+.pdf-section {
+    background: #f9fafb;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.pdf-section label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 5px;
+    margin-top: 10px;
+}
+
+.pdf-section label:first-child {
+    margin-top: 0;
+}
+
+/* Design Section */
+.design-section {
+    background: #ffffff;
+}
+
+#design-options {
+    animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .editor-panel {
+        width: 100%;
+        bottom: 0;
+        right: 0;
+        border-radius: 12px 12px 0 0;
+    }
+    
+    .editor-content {
+        max-height: 400px;
+    }
+}
+
+/* Scrollbar Styling */
+.editor-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+.editor-content::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.editor-content::-webkit-scrollbar-thumb {
+    background: #9ca3af;
+    border-radius: 4px;
+}
+
+.editor-content::-webkit-scrollbar-thumb:hover {
+    background: #6b7280;
+}
+
+/* Success/Error Messages */
+.editor-message {
+    padding: 10px 15px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    animation: fadeIn 0.3s;
+}
+
+.editor-message.success {
+    background: #d1fae5;
+    color: #065f46;
+    border: 1px solid #6ee7b7;
+}
+
+.editor-message.error {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
